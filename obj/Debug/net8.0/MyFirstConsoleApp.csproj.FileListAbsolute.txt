@@ -12,3 +12,4 @@ C:\Users\Olalekan\RiderProjects\MyFirstConsoleApp\obj\Debug\net8.0\refint\MyFirs
 C:\Users\Olalekan\RiderProjects\MyFirstConsoleApp\obj\Debug\net8.0\MyFirstConsoleApp.pdb
 C:\Users\Olalekan\RiderProjects\MyFirstConsoleApp\obj\Debug\net8.0\MyFirstConsoleApp.genruntimeconfig.cache
 C:\Users\Olalekan\RiderProjects\MyFirstConsoleApp\obj\Debug\net8.0\ref\MyFirstConsoleApp.dll
+C:\Users\Olalekan\RiderProjects\MyFirstConsoleApp\obj\Debug\net8.0\MyFirstConsoleApp.sourcelink.json
