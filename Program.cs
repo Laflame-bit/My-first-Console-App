@@ -1,34 +1,111 @@
-﻿//Task 1
-int a = 60;
-int b = 25;
+﻿//Challenge 1
+bool paidFees = true;
+bool hasIDcard = true;
+bool hasDoneMatric = false;
+bool isCitizen = false;
 
-Console.WriteLine($"Addition: {a + b}");
-Console.WriteLine($"Subtraction: {a - b}");
-Console.WriteLine($"Multiplication: {a * b}");
-Console.WriteLine($"Division: {(double)a / b}");
-Console.WriteLine($"Modulus: {a % b}");
+bool canTakeExam = (paidFees && hasIDcard) || hasDoneMatric || isCitizen;
+Console.WriteLine($"Can take exam: {canTakeExam}");
 
-//Task 2
-int y = 10;
-int z = 4;
-Console.WriteLine($"Integer division: {y / z}");
-Console.WriteLine($"Double division: {(double)y / z}");
+//Challenge 2
+bool hasDoneRegistration = true;
+paidFees = false;
+hasIDcard = true;
+isCitizen = false;
 
-//Task 3
-long population = 1000000;
-int increase = 50000;
-long newpopulation = population + increase;
-Console.WriteLine($"New population: {newpopulation}");
+bool canAccessSchoolPortal = (hasDoneRegistration && paidFees) || (isCitizen && hasIDcard);
+Console.WriteLine($"Can access school portal: {canAccessSchoolPortal}");
 
-//Task 4
-decimal price = 1500.75m;
-int quantity = 3;
-decimal totalPrice = price * quantity;
-Console.WriteLine($"Total price: {totalPrice}");
+//Challenge 3
+int score1 = 45;
+int score2 = 55;
+int score3 = 65;
+int score4 = 85;
+//Score 1
+if (score1 >= 80)
+{
+    Console.WriteLine($"Score: {score1}, Grade: A");
+}
+else if (score1 >= 60)
+{
+    Console.WriteLine($"Score: {score1}, Grade: B");
+}
+else if (score1 >= 50)
+{
+    Console.WriteLine($"Score: {score1}, Grade: C");
+}
+else
+{
+    Console.WriteLine($"Score: {score1}, Grade: Fail");
+}
+//Score 2
+if (score2 >= 80)
+{
+    Console.WriteLine($"Score: {score2}, Grade: A");
+}
+else if (score2 >= 60)
+{
+    Console.WriteLine($"Score: {score2}, Grade: B");
+}
+else if (score2 >= 50)
+{
+    Console.WriteLine($"Score: {score2}, Grade: C");
+}
+else
+{
+    Console.WriteLine($"Score: {score2}, Grade: Fail");
+}
+//Score 3
+if (score3 >= 80)
+{
+    Console.WriteLine($"Score: {score3}, Grade: A");
+}
+else if (score3 >= 60)
+{
+    Console.WriteLine($"Score: {score3}, Grade: B");
+}
+else if (score3 >= 50)
+{
+    Console.WriteLine($"Score: {score3}, Grade: C");
+}
+else
+{
+    Console.WriteLine($"Score: {score3}, Grade: Fail");
+}
+//Score 4
+if (score4 >= 80)
+{
+    Console.WriteLine($"Score: {score4}, Grade: A");
+}
+else if (score4 >= 60)
+{
+    Console.WriteLine($"Score: {score4}, Grade: B");
+}
+else if (score4 >= 50)
+{
+    Console.WriteLine($"Score: {score4}, Grade: C");
+}
+else
+{
+    Console.WriteLine($"Score: {score4}, Grade: Fail");
+}
 
-//Task 5
-int number1 = 20;
-int number2 = 30;
-int number3 = 40;
-double average = (number1 + number2 + number3) / 3.0;
-Console.WriteLine($"Average Score: {average}");
+//Challenge 4
+paidFees = true;
+hasIDcard = true;
+bool isStaff = false;
+bool bookReserved = false;
+
+bool canBorrow = (paidFees && hasIDcard) || (isStaff && !bookReserved);
+Console.WriteLine($"Can borrow book: {canBorrow}");
+
+// Challenge 5
+paidFees = true;
+hasIDcard = true;
+hasDoneMatric = false;
+hasDoneRegistration = false;
+isCitizen = false;
+
+bool fullyverified = paidFees && hasIDcard && (hasDoneMatric || hasDoneRegistration) || isCitizen && hasIDcard;
+Console.WriteLine($"Fullyverified: {fullyverified}");
+
