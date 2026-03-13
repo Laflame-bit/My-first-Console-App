@@ -1,111 +1,111 @@
-﻿//Challenge 1
-bool paidFees = true;
-bool hasIDcard = true;
-bool hasDoneMatric = false;
-bool isCitizen = false;
+﻿// Challenge 1
+bool paidFee = true;
+bool emailVerified = false;
+bool completedPrerequisite = false;
+bool isAdmin = false;
 
-bool canTakeExam = (paidFees && hasIDcard) || hasDoneMatric || isCitizen;
-Console.WriteLine($"Can take exam: {canTakeExam}");
+bool canAccessPremiumCourse = (paidFee && emailVerified) || completedPrerequisite || isAdmin;
+Console.WriteLine($"Can access premium course: {canAccessPremiumCourse}");
 
-//Challenge 2
-bool hasDoneRegistration = true;
-paidFees = false;
-hasIDcard = true;
-isCitizen = false;
+// Challenge 2
+bool hasMembership = false;
+bool hasID = true;
+bool isGuest = true;
+bool withMember = true;
 
-bool canAccessSchoolPortal = (hasDoneRegistration && paidFees) || (isCitizen && hasIDcard);
-Console.WriteLine($"Can access school portal: {canAccessSchoolPortal}");
+bool canEnterGym = (hasMembership && hasID) || (isGuest && withMember);
+Console.WriteLine($"Can enter gym: {canEnterGym}");
 
-//Challenge 3
-int score1 = 45;
-int score2 = 55;
-int score3 = 65;
-int score4 = 85;
-//Score 1
-if (score1 >= 80)
+// Challenge 3
+int exp1 = 1;
+int exp2 = 3;
+int exp3 = 6;
+int exp4 = 12;
+
+if (exp1 >= 10)
 {
-    Console.WriteLine($"Score: {score1}, Grade: A");
+    Console.WriteLine("Bonus level: Goldbonus");
 }
-else if (score1 >= 60)
+else if (exp1 >= 5 && exp1 < 10)
 {
-    Console.WriteLine($"Score: {score1}, Grade: B");
+    Console.WriteLine("Bonus level: Silver bonus");
 }
-else if (score1 >= 50)
+else if (exp1 >= 2 && exp1 < 5)
 {
-    Console.WriteLine($"Score: {score1}, Grade: C");
+    Console.WriteLine("Bonus level: Bronze bonus");
+}
+
+else 
+{
+    Console.WriteLine("Bonus level: No bonus");
+}
+
+if (exp2 >= 10)
+{
+    Console.WriteLine("Bonus level: Gold bonus");
+}
+else if (exp2 >= 5 && exp2 < 10)
+{
+    Console.WriteLine("Bonus level: Silver bonus");
+}
+else if (exp2 >= 2 && exp2 < 5)
+{
+    Console.WriteLine("Bonus level: Bronze bonus");
 }
 else
 {
-    Console.WriteLine($"Score: {score1}, Grade: Fail");
-}
-//Score 2
-if (score2 >= 80)
-{
-    Console.WriteLine($"Score: {score2}, Grade: A");
-}
-else if (score2 >= 60)
-{
-    Console.WriteLine($"Score: {score2}, Grade: B");
-}
-else if (score2 >= 50)
-{
-    Console.WriteLine($"Score: {score2}, Grade: C");
-}
-else
-{
-    Console.WriteLine($"Score: {score2}, Grade: Fail");
-}
-//Score 3
-if (score3 >= 80)
-{
-    Console.WriteLine($"Score: {score3}, Grade: A");
-}
-else if (score3 >= 60)
-{
-    Console.WriteLine($"Score: {score3}, Grade: B");
-}
-else if (score3 >= 50)
-{
-    Console.WriteLine($"Score: {score3}, Grade: C");
-}
-else
-{
-    Console.WriteLine($"Score: {score3}, Grade: Fail");
-}
-//Score 4
-if (score4 >= 80)
-{
-    Console.WriteLine($"Score: {score4}, Grade: A");
-}
-else if (score4 >= 60)
-{
-    Console.WriteLine($"Score: {score4}, Grade: B");
-}
-else if (score4 >= 50)
-{
-    Console.WriteLine($"Score: {score4}, Grade: C");
-}
-else
-{
-    Console.WriteLine($"Score: {score4}, Grade: Fail");
+    Console.WriteLine("Bonus level: No bonus");
 }
 
-//Challenge 4
-paidFees = true;
-hasIDcard = true;
-bool isStaff = false;
-bool bookReserved = false;
+if (exp3 >= 10)
+{
+    Console.WriteLine("Bonus level: Gold bonus");
+}
+else if (exp3 >= 5 && exp3 < 10)
+{
+    Console.WriteLine("Bonus level: Silver bonus");
+}
+else if (exp3 >= 2 && exp3 < 5)
+{
+    Console.WriteLine("Bonus level: Bronze bonus");
+}
+else
+{
+    Console.WriteLine("Bonus level: No bonus");
+}
 
-bool canBorrow = (paidFees && hasIDcard) || (isStaff && !bookReserved);
-Console.WriteLine($"Can borrow book: {canBorrow}");
+if (exp4 >= 10)
+{
+    Console.WriteLine("Bonus level: Gold bonus");
+}
+else if (exp4 >= 5 && exp4 < 10)
+{
+    Console.WriteLine("Bonus level: Silver bonus");
+}
+else if (exp4 >= 2 && exp4 < 5)
+{
+    Console.WriteLine("Bonus level: Bronze bonus");
+}
+else
+{
+    Console.WriteLine("Bonus level: No bonus");
+}
+
+// Challenge 4
+bool hasLicense = true;
+bool ageAbove21 = false;
+bool isVIP = true;
+hasID = true;
+
+bool canRentCar = (hasLicense && ageAbove21) || (isVIP && hasID);
+Console.WriteLine($"Can rent car: {canRentCar}");
 
 // Challenge 5
-paidFees = true;
-hasIDcard = true;
-hasDoneMatric = false;
-hasDoneRegistration = false;
-isCitizen = false;
+bool correctPassword = true;
+bool phoneVerified = true;
+emailVerified = false;
+isAdmin = false;
+bool accountActive = true;
 
-bool fullyverified = paidFees && hasIDcard && (hasDoneMatric || hasDoneRegistration) || isCitizen && hasIDcard;
-Console.WriteLine($"Fullyverified: {fullyverified}");
-
+bool canFullyAccessSystem = (correctPassword && phoneVerified && emailVerified) || (isAdmin && emailVerified);
+Console.WriteLine($"Can access system: {canFullyAccessSystem}");
